@@ -134,7 +134,7 @@ export default function Home() {
         </div>
         <Reveal delay={0.2} y={0} style={{ display: 'flex', justifyContent: 'center' }}>
           <img
-            src={`${import.meta.env.BASE_URL}logo.png`}
+            src={`${import.meta.env.BASE_URL}logo2.png`}
             alt="ASM-IITD chapter logo"
             style={{ width: '100%', maxWidth: 380, display: 'block' }}
           />
