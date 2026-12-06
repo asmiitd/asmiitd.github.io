@@ -15,7 +15,7 @@ export default function Footer() {
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
           <img
-            src={`${import.meta.env.BASE_URL}logo.png`}
+            src={`${import.meta.env.BASE_URL}logo2.png`}
             alt=""
             style={{ width: 38, height: 38, display: 'block', opacity: 0.9 }}
           />
