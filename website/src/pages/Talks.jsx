@@ -163,7 +163,7 @@ export default function Talks() {
       >
         <div style={{ position: 'relative', width: '100%', aspectRatio: '4 / 3' }}>
           <PosterImage
-            image="Microbytes.png"
+            image="Microbytes-v2.png"
             caption="Drop the series poster"
             alt="Microbytes — the Young Microbiologists Talk Series"
           />
