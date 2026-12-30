@@ -76,6 +76,19 @@ const upcomingTalks = []
 
 const pastTalks = [
   {
+    id: 'microbytes-dipshikha-chakravortty',
+    eyebrow: 'Microbytes · 30 December 2026',
+    title: 'Host-Pathogen Interactions: The Science and the Scientist',
+    speakers: [
+      {
+        name: 'Dr. Dipshikha Chakravortty',
+        role: 'Professor, MCB, Indian Institute of Science · Chair, ASM India Country Advisory Council',
+      },
+    ],
+    note: 'Microbytes session',
+    videoUrl: null,
+  },
+  {
     id: 'fireside-chat-asm-leadership',
     eyebrow: 'Fireside Chat · 26 September 2026',
     title: 'Charting the Future of Microbial Sciences: Insights from ASM Leadership',

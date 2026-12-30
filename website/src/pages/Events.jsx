@@ -16,21 +16,20 @@ function EventPhoto({ image, caption, alt }) {
   )
 }
 
-const upcomingEvents = [
+const upcomingEvents = []
+
+const pastEvents = [
   {
     id: 'ev-micropitch',
     eyebrow: 'Competition · 26 September 2026',
     title: 'MicroPitch',
     description:
-      '60 seconds, one idea. Record a pitch on any research, technology, idea or solution around the future of microbial sciences and post it on Instagram to enter. Finalists pitch live and get to interact with ASM CEO and distinguished guests.',
-    tags: ['Format: ≤60‑sec video', 'Entries close: 24 September 2026'],
+      '60 seconds, one idea — a pitch competition on the future of microbial sciences, submitted via Instagram. Finalists pitched live and got to interact with the ASM CEO and distinguished guests.',
+    tags: ['Format: ≤60‑sec video', 'Entries closed: 24 September 2026'],
     placeholder: 'Drop the MicroPitch poster',
     image: 'micropitch.jpeg',
     aspectRatio: '4 / 5',
   },
-]
-
-const pastEvents = [
   {
     id: 'ev-tour-of-stalls',
     eyebrow: 'Campus activity · 25/07/26',
@@ -185,9 +184,20 @@ export default function Events() {
           Open for entries now.
         </p>
       </Reveal>
-      {upcomingEvents.map((event, i) => (
-        <EventCard key={event.id} event={event} isLast={i === upcomingEvents.length - 1} delay={0.12 + i * 0.08} />
-      ))}
+      {upcomingEvents.length === 0 ? (
+        <Reveal
+          delay={0.12}
+          style={{ padding: '40px 26px', marginBottom: 64, border: '1px dashed #D3C1A4', borderRadius: 4, textAlign: 'center' }}
+        >
+          <p style={{ margin: 0, fontSize: 15, color: '#7C6A5C' }}>
+            No events scheduled right now — check back soon.
+          </p>
+        </Reveal>
+      ) : (
+        upcomingEvents.map((event, i) => (
+          <EventCard key={event.id} event={event} isLast={i === upcomingEvents.length - 1} delay={0.12 + i * 0.08} />
+        ))
+      )}
 
       <div style={{ height: 64 }} />
 
